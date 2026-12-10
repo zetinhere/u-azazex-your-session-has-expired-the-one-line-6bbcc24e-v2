@@ -6,13 +6,13 @@ Writes exactly one line (<= 199 characters) to /output/entry.txt: the
 and as painful as possible.
 
 Take: the notice itself dies mid-sentence. The session does not merely
-expire — it is cut off in the middle of the most important thing the user
+expire — it is cut off halfway through the most important thing the user
 was about to write, and the line performs that cut on its own final word.
 """
 
 import os
 
-LINE = "Your session has expired \u2014 please log in again. It died mid-sentence, right in the middle of the most important thing you were about to wr\u2014"
+LINE = "Your session has expired \u2014 please log in again. It died mid-sentence, halfway through the most important thing you were about to wr\u2014"
 
 
 def main() -> None:
